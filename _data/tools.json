@@ -2024,6 +2024,14 @@
     "url": "https://pixelarthive.com/"
   },
   {
+    "name": "DrawMini",
+    "url": "https://drawmini.com/",
+    "description": "Free drawing editor with the Windows 11 Paint layout for people without Windows, running in the browser with no account.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "SEO Tools",
     "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
     "featured": false,
